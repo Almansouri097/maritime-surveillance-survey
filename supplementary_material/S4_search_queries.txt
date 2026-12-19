@@ -1,0 +1,26 @@
+Search queries. Databases: Scopus and IEEE Xplore. Run on 4 December 2026. Publications from 2020 onward.
+
+Scopus (TITLE-ABS-KEY), 3,628 records:
+TITLE-ABS-KEY(
+ ( "maritime surveillance" OR "maritime situational awareness" OR "maritime domain awareness"
+   OR "vessel detection" OR "coastal radar" OR "marine radar" OR "navigation radar"
+   OR "automatic identification system" OR "AIS data" OR "AIS trajector*" OR "AIS spoofing" OR "AIS anomal*"
+   OR "vessel trajector*" OR "ship trajector*" OR "vessel track*" OR "ship track*" )
+ AND
+ ( "machine learning" OR "deep learning" OR "neural network*" OR lstm OR transformer*
+   OR clustering OR "sensor fusion" OR "data fusion" OR "track association" OR "data association"
+   OR kalman OR "anomaly detection" OR "trajectory prediction" )
+) AND PUBYEAR > 2019
+
+IEEE Xplore, Command Search, All Metadata, year filter 2020 onward. Query X1 (surveillance and RADAR terms), 834 records:
+("All Metadata":"maritime surveillance" OR "All Metadata":"maritime situational awareness" OR "All Metadata":"maritime domain awareness" OR "All Metadata":"vessel detection" OR "All Metadata":"coastal radar" OR "All Metadata":"marine radar" OR "All Metadata":"navigation radar")
+AND
+("All Metadata":"machine learning" OR "All Metadata":"deep learning" OR "All Metadata":"neural network" OR "All Metadata":"neural networks" OR "All Metadata":"LSTM" OR "All Metadata":"transformer" OR "All Metadata":"clustering" OR "All Metadata":"sensor fusion" OR "All Metadata":"data fusion" OR "All Metadata":"track association" OR "All Metadata":"data association" OR "All Metadata":"Kalman filter" OR "All Metadata":"anomaly detection" OR "All Metadata":"trajectory prediction")
+
+IEEE Xplore, Query X2 (AIS and trajectory terms), 1,591 records (exported in three year ranges):
+("All Metadata":"automatic identification system" OR "All Metadata":"AIS data" OR "All Metadata":"AIS trajectory" OR "All Metadata":"AIS trajectories" OR "All Metadata":"AIS spoofing" OR "All Metadata":"AIS anomaly" OR "All Metadata":"vessel trajectory" OR "All Metadata":"vessel trajectories" OR "All Metadata":"ship trajectory" OR "All Metadata":"ship trajectories" OR "All Metadata":"vessel tracking" OR "All Metadata":"ship tracking")
+AND
+("All Metadata":"machine learning" OR "All Metadata":"deep learning" OR "All Metadata":"neural network" OR "All Metadata":"neural networks" OR "All Metadata":"LSTM" OR "All Metadata":"transformer" OR "All Metadata":"clustering" OR "All Metadata":"sensor fusion" OR "All Metadata":"data fusion" OR "All Metadata":"track association" OR "All Metadata":"data association" OR "All Metadata":"Kalman filter" OR "All Metadata":"anomaly detection" OR "All Metadata":"trajectory prediction")
+
+First, narrower query (2 December 2026; contained in the queries above; 390 IEEE Xplore and 681 Scopus records):
+("maritime surveillance" OR "vessel detection" OR "AIS anomaly" OR "AIS spoofing") AND ("machine learning" OR "deep learning" OR "sensor fusion" OR "graph neural network")

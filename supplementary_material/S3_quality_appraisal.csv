@@ -1,0 +1,190 @@
+﻿bib_key,title,year,doi,origin,evaluation_data,generalization_test,public_data_or_code,appraised
+afflisio2021,Malicious AIS Spoofing and Abnormal Stealth Deviations: A Comprehensive Statistical Framework for Maritime Anomaly Detection,2021,10.1109/TAES.2021.3083466,database search,?,,,True
+agrebi2025,Synthetic GPS Data Generation and AI Detection Response for Spoofing on Maritime Autonomous Surface Ships,2025,10.1109/ACCESS.2025.3637541,database search,S,,,True
+androjna2023,AIS Data Manipulation in the Illicit Global Oil Trade,2024,10.3390/jmse12010006,other source,R,,,True
+authais,"Auth-AIS: Secure, Flexible, and Backward-Compatible Authentication of Vessels AIS Broadcasts",2022,10.1109/TDSC.2021.3069428,other source,,,,False
+balsahin2026,Multi-sensor data fusion in maritime surveillance: a review on methods and applications,2026,10.7717/peerj-cs.3765,database search,,,,False
+cichocki2026,Cybersecurity challenges and vulnerabilities of the automatic identification system in maritime transport,2026,10.61089/aot2026.1jaejy17,database search,,,,False
+d0,Real-Time Multi-Sensor Maritime Surveillance System with AI-Driven Vessel Classification and Continuous Learning,2025,10.1109/csitss67709.2025.11295618,database search,R,,,True
+d100,RDDiffusion: A Dual-Head Heavy-Tailed Diffusion Model for Robust Multitarget Radar Detection,2026,10.1109/taes.2026.3742697,database search,M,,Y,True
+d111,A Multistage Detection Framework Based on TFA and Multiframe Correlation for HFSWR,2025,10.1109/jstars.2025.3527468,database search,?,,,True
+d112,Event-Level Abnormal Docking Recognition via Dual-Vessel Interaction Evolution and Consistency Fusion,2026,10.1109/prmvai70103.2026.11605601,database search,R,Y,,True
+d114,Two-Stage Target Detection for Compact HFSWR With Space-to-Depth YOLOv8 and Multiframe ViT,2025,10.1109/jstars.2025.3556138,database search,R,,,True
+d128,Automated ship movement anomaly detection using isolation forest and one-class SVM at Tanjung Priok Port,2026,10.1049/icp.2026.2122,database search,R,,,True
+d133,Robust Track-to-Track Association Using Graph Representation Learning for T/R--R Compact HFSWR,2026,10.1109/trs.2026.3741323,database search,R,,Y,True
+d140,DDFE-CLNet: A Dual-Domain Feature Extraction and Contrastive Learning Framework for Robust Fishing Vessel Activity Classification,2026,10.1109/oceans66983.2026.11616957,database search,R,,Y,True
+d141,Implementation of Unsupervised Learning Based On AIS Data of LAPAN Satellites,2021,10.1109/icares53960.2021.9665195,database search,R,,,True
+d144,Target Detection for HFSWR Based on an S3D Algorithm,2020,10.1109/access.2020.3044467,database search,M,,Y,True
+d145,A Two-Stage Hierarchical One-Class Classification Structure for HFSWR Ship-Target Detection,2023,10.1109/tgrs.2023.3322112,database search,R,,,True
+d15,AI-ARC Baltic Demo: Detecting Illegal Activities at Sea,2024,10.23919/fusion59988.2024.10706447,database search,R,,,True
+d156,Learning Ship Activity Patterns in Maritime Data Streams: Enhancing CEP Rule Learning by Temporal and Spatial Relations and Domain-Specific Functions,2023,10.1109/tits.2023.3282246,database search,R,,,True
+d164,Multiframe Detection of Sea-Surface Small Target Using Improved YOLOv5,2022,10.1109/iccc56324.2022.10065981,database search,?,,,True
+d165,A CNN-LSTM Network for Augmenting Target Detection in Real Maritime Wide Area Surveillance Radar Data,2020,10.1109/access.2020.3025144,database search,R,,,True
+d171,A-Based Topological Search for Trajectory Completion in Sparse Spatiotemporal Data,2025,10.1109/icaice68195.2025.11382218,database search,R,,,True
+d179,RASAV: Reliability-Aware SAR-AIS Verification for Dark Ship Detection,2026,10.1109/igarss60577.2026.11730526,database search,?,,,True
+d184,AIS-Assisted Multi-Quantization Learning for Physical Oriented SAR Ship Detection and Physical Attribute Estimation,2026,10.1109/eicars71536.2026.11694783,database search,R,,,True
+d185,A Review of Maritime Spatio-temporal Data Analytics,2021,10.1109/compe53109.2021.9751726,database search,,,,False
+d193,"Integrating marine radar in a multi-sensor platform for remote, unsupervised vessel tracking in the nearshore environment",2020,10.1109/ieeeconf38699.2020.9389460,database search,R,,,True
+d196,Lightweight Deep Learning for Marine Target Detection in Sea Clutter,2025,10.1109/iseae64934.2025.11041914,database search,R,,Y,True
+d202,Anomaly Detection Through AIS Ship Data: A Multi-Method Approach Using Machine Learning and Geofencing,2025,10.1109/urtc68753.2025.11533142,database search,R,,,True
+d209,"Data Analytics, Machine Learning and Risk Assessment for Surveillance and Situation Awareness",2020,10.23919/irs48640.2020.9253816,database search,?,,,True
+d213,Predicting Illegal Fishing Activities Using AIS Signal Anomalies,2026,10.1109/iccmrai67732.2026.11723650,database search,?,,,True
+d218,Multitarget Data Association Based on Cascaded Neural Networks for Compact HFSWR,2025,10.1109/trs.2025.3595922,database search,M,,,True
+d222,"How High-Tech Solutions Support the Fight Against IUU and Ghost Fishing: A Review of Innovative Approaches, Methods, and Trends",2022,10.1109/access.2022.3212384,database search,,,,False
+d224,Real-Time AIS Anomaly Detection in Maritime Tactical Data System Using AIS/Radar Track Association Approach,2023,10.1109/iciss59129.2023.10291906,database search,M,,,True
+d23,Developing a Robotic Hybrid Network for Coastal Surveillance: the INFORE Experience,2021,10.23919/oceans44145.2021.9705662,database search,?,,,True
+d240,Fusion of Camera-based Vessel Detection and AIS for Maritime Surveillance,2021,10.23919/icac50006.2021.9594203,database search,?,,,True
+d257,Distributed Mission and Data Management System for Airborne Maritime Surveillance,2021,10.1109/conecct52877.2021.9622525,database search,,,,False
+d258,Computer Vision and Machine Learning Approach for Correlating Optical Coordinates with AIS Data in Maritime Surveillance,2026,10.1109/lgrs.2026.3679654,database search,R,,Y,True
+d264,Leveraging SAR Satellites and AI for Real-Time Dark Vessel Detection and Maritime Surveillance,2025,10.1109/oceans58557.2025.11104622,database search,R,,,True
+d275,Detection of Commercial Fishing-related Slipping Events using Multimodal Data,2022,10.1109/ism55400.2022.00032,database search,R,,,True
+d277,Space-Based Global Maritime Surveillance. Part I: Satellite Technologies,2021,10.1109/maes.2021.3070862,database search,,,,False
+d28,A Suspicious Transshipment Detection Framework with AIS Data Adaptive Reconstruction,2025,10.1109/ictc66702.2025.11388727,database search,?,,,True
+d286,AI/ML-Enabled Maritime Data Analytics Tool,2026,10.1109/icndia68971.2026.11794197,database search,?,,,True
+d293,A Model for the Identification of Anomalous Fishing Vessels Using Data Association and Route Prediction Techniques,2024,10.1109/igarss53475.2024.10642945,database search,R,,,True
+d304,LLM-Based Agentic Decision Support for Maritime Threat Assessment,2026,10.1109/icads69450.2026.11545513,database search,R,,,True
+d315,An Adaptive Ionosphere Clutter Suppression and Target Detection Method for HFSWR Maritime Surveillance,2023,10.1109/tgrs.2023.3313878,database search,R,,,True
+d32,Cascaded Fine Detection of Small Object in Large-Scale SAR Images Leveraging AIS Data,2025,10.1109/jstars.2025.3612035,database search,R,,,True
+d321,Low Radar Cross Section Target Detection and Classification for Pulse Radar Systems using RPCA and Deep Learning,2026,10.1109/mercon71835.2026.11691452,database search,?,,,True
+d324,Machine Learning Support for Radar-Based Surveillance Systems,2021,10.1109/maes.2020.3001966,database search,,,,False
+d326,Ship Detection on Single-Band Grayscale Imagery Using Deep Learning and AIS Signal Matching Using Non-Rigid Transformations,2020,10.1109/igarss39084.2020.9323302,database search,?,,,True
+d333,NeelaNetra: A Data Driven Maritime Intelligence System for Detecting Illegal Fishing Using AIS Trajectory Analysis,2026,10.1109/ictest69239.2026.11722711,database search,?,,,True
+d342,Multi-Sensor Multi-Target Tracking for Maritime Surveillance with Autonomous Surface Vehicles Using Belief Propagation,2025,10.1109/oceans58557.2025.11104349,database search,S,,,True
+d345,Research on Radar/AIS Combined Surveillance Technology,2022,10.1109/ciss57580.2022.9971303,database search,S,,,True
+d358,Multi-Dimension Feature Learning of Radar Echoes for HFSWR Maritime Surveillance,2023,10.1109/isap57493.2023.10388865,database search,?,,,True
+d376,Ship anomalous behavior detection based on interval prediction of multiple vessel trajectories,2025,10.1016/j.engappai.2025.111693,database search,R,,,True
+d382,Multimodal Physics-Informed Graph Neural Diffusion for Edge Detection of AIS-Dark Illegal Fishing Vessels,2026,10.1016/j.procs.2026.06.143,database search,R,,,True
+d403,Orientation-aware dynamic vision-AIS association for UAV-based maritime surveillance,2026,10.1016/j.oceaneng.2026.125796,database search,R,,Y,True
+d405,DynseNet: A Dynamic Dense-Connection Neural Network for Land--Sea Classification of Radar Targets,2025,10.3390/app15158703,database search,?,,,True
+d416,SVIADF: Small Vessel Identification and Anomaly Detection Based on Wide-Area Remote Sensing Imagery and AIS Data Fusion,2025,10.3390/rs17050868,database search,?,,,True
+d42,Enhanced YOLO with Radar Attention and Multi-Scale Fusion for Maritime Target Detection,2025,10.1109/ipmml68499.2025.11406982,database search,?,,,True
+d441,Environment-Aware Multi-Sensor Fusion for Maritime Domain Awareness: A Comprehensive Review,2025,10.7780/kjrs.2025.41.6.21,database search,,,,False
+d445,EAC-based ensemble clustering with four-dimensional features for upbound and downbound route extraction in inland waterways,2026,10.1016/j.oceaneng.2026.127057,database search,R,,,True
+d448,Deep Learning-Empowered Unsupervised Maritime Anomaly Detection,2023,10.1007/978-981-99-8178-6_15,database search,?,,,True
+d459,Isolation Forest-Based Anomaly Detection of Vessels Using AIS Data,2025,10.1007/978-981-96-5860-2_11,database search,?,,,True
+d46,Intelligent Data-Driven Vessel Trajectory Prediction in Marine Transportation Cyber-Physical System,2021,10.1109/ithings-greencom-cpscom-smartdata-cybermatics53846.2021.00058,database search,R,,,True
+d461,Cloud edge enabled stacked ensemble learning framework with meta model for situation aware maritime traffic monitoring and control systems,2025,10.1038/s41598-025-25020-5,database search,?,,,True
+d463,Investigations of Anomalies in Ship Movement During a Voyage,2025,10.3390/electronics14234733,database search,R,,,True
+d486,Online Learning Probabilistic Event Calculus Theories in Answer Set Programming,2021,10.1017/s1471068421000107,database search,?,,,True
+d492,Exploiting multiclass classification algorithms for the prediction of ship routes: a study in the area of Malta,2020,10.1108/jsit-10-2019-0212,database search,R,,,True
+d498,Target Detection in Clutter/Interference Regions Based on Deep Feature Fusion for HFSWR,2021,10.1109/jstars.2021.3082044,database search,?,,,True
+d5,Multi-Sensor Data Fusion to Enhance Maritime Situational Awareness,2023,10.1109/igarss52108.2023.10282392,database search,?,,,True
+d501,WOLED: A tool for Online Learning Weighted Answer Set Rules for Temporal Reasoning Under Uncertainty,2020,10.24963/kr.2020/81,database search,R,,,True
+d503,A Quasi-Intelligent Maritime Route Extraction from AIS Data,2022,10.3390/s22228639,database search,?,,,True
+d507,Data-driven methods for detection of abnormal ship behavior: Progress and trends,2023,10.1016/j.oceaneng.2023.113673,database search,,,,False
+d526,A Comprehensive Study of Clustering-Based Techniques for Detecting Abnormal Vessel Behavior,2023,10.3390/rs15061477,database search,R,,,True
+d529,Research on AIS Data Aided Ship Classification in Spaceborne SAR Images,2022,10.1145/3581807.3581833,database search,?,,,True
+d539,Comparing spatial patterns of marine vessels between vessel-tracking data and satellite imagery,2023,10.3389/fmars.2022.1076775,database search,R,,,True
+d541,Learning of utility functions for the behaviour analysis in maritime surveillance tasks,2020,,database search,S,,,True
+d561,The Feature-level Fusion of AIS and Sonar Information based on LSTM-Transformer Joint Model,2025,10.1088/1742-6596/3007/1/012053,database search,R,,,True
+d569,Detection of spoofed AIS: Simulated tracks vs. real maritime data,2025,10.33436/v35i1y202503,database search,M,,,True
+d572,A vessel trajectory abnormal behavior classification method for cross-domain generalization and local motion pattern similarity mitigation,2027,10.1016/j.ress.2026.113742,database search,?,Y,,True
+d583,Abnormal ship detection and associated factor analysis based on the integration of remote sensing and AIS data,2026,10.1016/j.oceaneng.2026.129169,database search,R,,,True
+d593,Satellite Image Application System Development for Korean Maritime Domain Awareness,2024,10.52202/078366-0019,database search,,,,False
+d6,EASY: Exponential Attention with SSM Yearning Network for Ship AIS Abnormal Detection,2025,10.1109/admit67050.2025.11337174,database search,R,,,True
+d600,Anomaly detection in ship trajectories using machine learning and dynamic time warping,2025,10.1016/j.engappai.2025.111185,database search,M,,,True
+d61,Multi-Mission Multi-Frequency Maritime Surveillance with Spatial-Temporal Matching,2026,10.1109/igarss60577.2026.11731176,database search,R,,,True
+d617,SIAP: Synthetic dataset for maritime vessel risk profiling and illegal activity prediction,2025,10.1016/j.dib.2025.112101,database search,S,,Y,True
+d619,Track-to-track association from diverse source ship trajectory based on an improved graph neural network,2025,10.1016/j.apor.2025.104598,database search,R,,,True
+d623,Features Extraction and Correlation Analysis of Multi-Source Data for Maritime Targets,2025,10.11999/JEIT250200,database search,R,,,True
+d631,Design of Antasena: an AI-powered maritime surveillance and anomaly detection system for security decision support,2026,10.11591/ijai.v15.i1.pp269-288,database search,,,,False
+d634,Unsupervised Sea Clutter Suppression for Maritime Radar Target Detection via Contrastive Twin Squeeze-and-Excitation U-Nets,2026,10.1109/jsen.2026.3690252,database search,M,,,True
+d641,Deep Maritime Awareness through Sequential Modeling of AIS Trajectories,2026,10.5220/0014295400004052,database search,?,,,True
+d646,Fine-Grained Spaceborne SAR Ship Classification into Nine Categories via AIS Association,2026,10.3390/rs18132223,database search,R,,,True
+d659,Semi-supervised vessel trajectory analysis for unregulated fishing activity detection,2026,10.1016/j.engappai.2026.113933,database search,R,Y,,True
+d662,Assessing AI-Driven Information Retrieval Systems for Real-Time Marine Traffic Monitoring,2025,10.51983/ijiss-2025.ijiss.15.4.26,database search,?,,,True
+d674,AIS Matcher: A Precise Matching Method of SAR Imagery and AIS Vessel Data for Maritime Object Identification,2025,10.7780/kjrs.2025.41.6.18,database search,R,,,True
+d683,Advancing Marine Surveillance: A Hybrid Approach of Physics Infused Neural Network for Enhanced Vessel Tracking Using Automatic Identification System Data,2024,10.3390/jmse12111913,database search,M,,,True
+d703,Multimodal AI-enhanced ship detection for mapping fishing vessels and informing on suspicious activities,2025,10.1016/j.patrec.2025.02.022,database search,R,,Y,True
+d704,Artificial Intelligence in Maritime Domain Awareness Applications: Trends and Prospects,2024,10.1007/978-3-031-63337-9_10,database search,,,,False
+d705,SPECTRE: Marine Traffic Monitoring Through an Innovative AI-Powered Multi-Sensor Multi-Mission Framework,2024,10.52202/078362-0153,database search,?,,,True
+d71,Predicting Detection Range of Maritime Sensors: a Meteorological Data-Driven Approach,2024,10.1109/ecai61503.2024.10607396,database search,R,,,True
+d710,Multimodal Data Fusion-based Graph Neural Networks for Ship Trajectory Prediction,2026,10.1142/s021812662650012x,database search,?,,,True
+d714,Big Data-Based Literature Study on Automatic Identifition System Data and Synthetic Aparture Radar Image Integration for Illegal Fishing in Maritime Awareness,2026,10.1051/bioconf/202621608002,database search,,,,False
+d715,Azimuth-guided spatiotemporal deep learning for integrated vessel detection and DOA estimation in shipborne HFSWR,2026,10.1016/j.oceaneng.2026.125243,database search,R,,,True
+d728,Late-Fusion of Heterogeneous Maritime Data Using Self-Attention for Interpretable Anomaly Detection,2026,10.32604/cmc.2026.079708,database search,?,,,True
+d740,Buffer collision risk encounter identification based on incremental HDBSCAN clustering,2025,10.1016/j.oceaneng.2025.123051,database search,?,,,True
+d742,Enhanced Maritime Safety Through Deep Learning and Feature Selection,2025,10.1007/978-3-031-77389-1_24,database search,?,,,True
+d750,Efficient Deep Learning for Maritime Surveillance: Real-Time Anomaly Detection and Self-Supervised AIS Trajectory Forecasting,2026,10.3390/computers15100721,database search,R,Y,,True
+d752,Insights into deep learning-based vessel detection and characterization using SAR and AIS data,2025,10.1117/12.3070022,database search,R,,,True
+d77,Enhancing Maritime Situational Awareness through Multimodal Fusion: Insights from a Real-World Experiment,2025,10.1109/sdf67080.2025.11331253,database search,R,,,True
+d8,Quasi-Tracking of Dark Ships with an AI-Based Multi-Mission Multi-Frequency Approach,2025,10.1109/igarss55030.2025.11242273,database search,?,,,True
+d81,AIS Data-Guided Geolocation Correction Method for Low-Orbit Satellite Remote Sensing Imagery,2024,10.1109/jstars.2024.3470903,database search,R,,,True
+ecfr101,"33 CFR Part 101, Subpart F---Cybersecurity",2026,,other source,,,,False
+gaglione2020,Bayesian information fusion and multitarget tracking for maritime situational awareness,2020,10.1049/iet-rsn.2019.0508,other source,M,,,True
+hem2024,Validation of Automatic Identification System Information With Exteroceptive Sensor Fusion for Unmanned Marine Operations,2024,10.1109/MITS.2024.3389869,database search,M,,,True
+iphar2020,Data integrity assessment for maritime anomaly detection,2020,10.1016/j.eswa.2020.113219,database search,?,,,True
+jacob2018,Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference,2018,10.1109/CVPR.2018.00286,other source,,,,False
+jin2023,Radar and AIS Track Association Integrated Track and Scene Features Through Deep Learning,2023,10.1109/JSEN.2023.3245647,database search,S,,,True
+levy2026,"AIS Cybersecurity: Challenges, Vulnerabilities, and Mitigation Strategies",2026,10.3390/jmse14141258,database search,,,,False
+louart2023,Detection of AIS messages falsifications and spoofing by checking messages compliance with TDMA protocol,2023,10.1016/j.dsp.2023.103983,database search,R,,,True
+louart2024,An approach to detect identity spoofing in AIS messages,2024,10.1016/j.eswa.2024.124257,database search,R,,Y,True
+lu2026,Graph Learning-Driven Multi-Vessel Association: Fusing Multimodal Data for Maritime Intelligence,2026,10.1109/TITS.2026.3655007,database search,R,,,True
+mange2024,Track-to-Track AIS / Radar Association and Uncertainty Estimation by Coherent Point Drift,2024,10.23919/EUSIPCO63174.2024.10715106,database search,?,,,True
+msc428,Resolution MSC.428(98): Maritime Cyber Risk Management in Safety Management Systems,2017,,other source,,,,False
+nis2,Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2 Directive),2022,,other source,,,,False
+ref1,"Guidelines on Maritime Cyber Risk Management, MSC-FAL.1/Circ.3/Rev.4",2026,,other source,,,,False
+ref11,ADSRP: A DBSCAN-SNN Framework for AIS-Based Ship Route Planning Using Spatiotemporal Feature Fusion,2025,10.31449/inf.v49i5.8979,other source,R,,,True
+ref12,Cybersecurity Attacks on Software Logic and Error Handling Within AIS Implementations: A Systematic Testing of Resilience,2022,10.1109/ACCESS.2022.3158943,other source,R,,,True
+ref13,Vessel Pattern Knowledge Discovery from AIS Data: A Framework for Anomaly Detection and Route Prediction,2013,10.3390/e15062218,other source,R,,,True
+ref14,Detection of false AIS messages for the improvement of maritime situational awareness,2015,10.23919/OCEANS.2015.7401841,other source,?,,,True
+ref16,Behavioral Model Anomaly Detection in Automatic Identification Systems (AIS),2020,10.1109/CCWC47524.2020.9031248,database search,?,,,True
+ref17,A Trajectory Scoring Tool for Local Anomaly Detection in Maritime Traffic Using Visual Analytics,2021,10.3390/ijgi10060412,database search,?,,,True
+ref18,Rule-based expert system for maritime anomaly detection,2010,10.1117/12.849131,other source,,,,False
+ref2,Cybersecurity in the Marine Transportation System; Final Rule,2025,,other source,,,,False
+ref23,Intelligent Anomaly Detection of Trajectories for IoT Empowered Maritime Transportation Systems,2023,10.1109/TITS.2022.3162491,database search,R,Y,,True
+ref25,Vessel Trajectory Similarity Computation Based on Heterogeneous Graph Neural Network,2023,10.3390/jmse11071318,database search,?,,,True
+ref27,STGVAD: Spatio-Temporal Graph-Based Vessel Behavior Anomaly Detection,2026,10.1109/ACCESS.2025.3609783,database search,M,,,True
+ref28,"AIS-LLM: A Unified Framework for Maritime Trajectory Prediction, Anomaly Detection, and Collision Risk Assessment With Explainable Forecasting",2026,10.1109/ACCESS.2026.3705215,database search,R,,Y,True
+ref3,Surface Vessels Detection and Tracking Method and Datasets with Multi-Source Data Fusion in Real-World Complex Scenarios,2025,10.3390/s25072179,database search,R,,Y,True
+ref30,The Effect of the Common Process Noise on the Two-Sensor Fused-Track Covariance,1986,10.1109/TAES.1986.310815,other source,,,,False
+ref31,Multiple-model estimation with variable structure,1996,10.1109/9.489270,other source,,,,False
+ref32,End-to-end deep learning for smart maritime threat detection: an AE–CNN–LSTM-based approach,2025,10.1038/s41598-025-19450-4,other source,S,,,True
+ref33,Dark Ship Detection via Optical and SAR Collaboration: An Improved Multi-Feature Association Method Between Remote Sensing Images and AIS Data,2025,10.3390/rs17132201,database search,R,,,True
+ref34,Intelligent Edge-Enabled Efficient Multi-Source Data Fusion for Autonomous Surface Vehicles in Maritime Internet of Things,2022,10.1109/TGCN.2022.3158004,database search,R,,,True
+ref4,A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise,1996,,other source,,,,False
+ref42,FPGA-Based Parallel DBSCAN Architecture,2014,10.1007/978-3-319-05960-0_1,other source,,,,False
+ref43,Federated Learning for Anomaly Detection in Maritime Movement Data,2024,10.1109/MDM61037.2024.00030,database search,?,,,True
+ref45,A New Ship Trajectory Clustering Method Based on PSO-DBSCAN,2026,10.3390/jmse14020214,database search,R,,,True
+ref46,"Heterogeneous integrated dataset for Maritime Intelligence, surveillance, and reconnaissance",2019,10.1016/j.dib.2019.104141,other source,,,,False
+ref47,AIS data,,,other source,,,,False
+ref48,Building a Practical Multi-Sensor Platform for Monitoring Vessel Activity near Marine Protected Areas: Case Studies from Urban and Remote Locations,2023,10.3390/rs15133216,other source,R,,,True
+ref49,Improving maritime traffic surveillance in inland waterways using the robust fusion of AIS and visual data,2023,10.1016/j.oceaneng.2023.114198,database search,?,,,True
+ref6,Modeling Vessel Behaviours by Clustering AIS Data Using Optimized DBSCAN,2021,10.3390/SU13158162,database search,R,,Y,True
+ref7,Application of Three-Dimensional Hierarchical Density-Based Spatial Clustering of Applications with Noise in Ship Automatic Identification System Trajectory-Cluster Analysis,2025,10.3390/app15052621,database search,R,,,True
+ref8,An AIS Data-Driven Approach to Analyze the Pattern of Ship Trajectories in Ports Using the DBSCAN Algorithm,2021,10.3390/app11020799,database search,R,,,True
+ref9,A Deep Ship Trajectory Clustering Method Based on Feature Embedded Representation Learning,2025,10.3390/jmse14010081,database search,?,,,True
+s137,Detecting Intentional AIS Shutdown in Open Sea Maritime Surveillance Using Self-Supervised Deep Learning,2024,10.1109/tits.2023.3322690,database search,R,,,True
+s155,Edge Computing-Enabled Multi-Sensor Data Fusion for Intelligent Surveillance in Maritime Transportation Systems,2022,10.1109/dasc/picom/cbdcom/cy55231.2022.9927993,database search,R,,,True
+s156,EdgeGuard for Edge AI-Based Maritime Threat Detection at Strategic Chokepoints,2026,10.1109/dtisd69661.2026.11668344,database search,S,,,True
+s164,Enhanced Vessel Detection in Maritime Surveillance using Multi-Modal Data Integration and Deep Learning,2024,10.1109/i-smac61858.2024.10714663,database search,R,,,True
+s189,GeoTrackNet,2022,10.1109/tits.2021.3055614,database search,R,,,True
+s229,Image and AIS Data Fusion Technique for Maritime Computer Vision Applications,2024,10.1109/wacvw60836.2024.00098,database search,R,,,True
+s258,"Maritime Surveillance by Multiple Data Fusion: An Application Based on Deep Learning Object Detection, AIS Data and Geofencing",2023,10.5220/0011670100003417,database search,?,,,True
+s262,Maritime Vessel Route Extraction and Automatic Information System (AIS) Spoofing Detection,2021,10.1109/icaect49130.2021.9392536,database search,R,,,True
+s274,Multi-Modal Graph Neural Network-Inspired Vessel Identification and Tracking for UAV-Based Maritime Surveillance,2026,10.1109/jiot.2026.3741844,database search,R,,Y,True
+s276,Multi-sensor Analytic System Architecture for Maritime Surveillance,2024,10.1109/syscon61195.2024.10553489,database search,R,,,True
+s280,Multi-Sensor Fusion-Driven Surface Vessel Identification and Tracking Using Unmanned Aerial Vehicles for Maritime Surveillance,2025,10.1109/tce.2025.3527000,database search,R,,,True
+s296,Outlier detection in maritime environments using AIS data and deep recurrent architectures,2024,10.1145/3652037.3663916,database search,R,,Y,True
+s303,Real-time Detection of Spoofed AIS: Enhancing Maritime Surveillance Against Induced Noise,2025,10.24846/v34i3y202505,database search,M,,,True
+s327,Ship Classification and Anomaly Detection Based on Spaceborne AIS Data Considering Behavior Characteristics,2022,10.3390/s22207713,database search,R,,,True
+s337,Space-Based Global Maritime Surveillance. Part II: Artificial Intelligence and Data Fusion Techniques,2021,10.1109/maes.2021.3070884,database search,,,,False
+s350,Surface Target Situational Awareness Method Based on an Adaptive Graph Temporal Network Fusing AIS and Sonar Data,2026,10.1109/icaace69793.2026.11508923,database search,?,,,True
+s37,A Synergic Integration of AIS Data and SAR Imagery to Monitor Fisheries and Detect Suspicious Activities,2021,10.3390/s21082756,database search,R,,,True
+s377,Vessel Trajectory Route Spoofed Points Detection Using AIS Data: A Bi-LSTM Approach,2025,10.14429/dsj.20464,database search,R,,,True
+s4,"A comprehensive review of multimodal artificial intelligence techniques in maritime surveillance using AIS, SAR, and optical data fusion",2026,10.1016/j.array.2026.100931,database search,,,,False
+s42,Abnormal Vessel Activity Detection Using a Two-Level Grid Representation of AIS Data,2026,10.1109/access.2026.3662397,database search,R,Y,,True
+s46,"AI at Sea, Year Six: Performance Evaluation, Failures, and Insights from the Operational Meta-Analysis of SatShipAI, a Sensor-Fused Maritime Surveillance Platform",2025,10.3390/electronics14183648,database search,R,,,True
+s55,AIS Spoofing: A Tutorial for Researchers,2024,10.1109/lcn60385.2024.10639747,database search,,,,False
+s6,A comprehensive survey on the applications of machine learning techniques on maritime surveillance to detect abnormal maritime vessel behaviors,2023,10.1007/s13437-023-00312-7,database search,,,,False
+s68,Anomaly detection for evolving maritime trajectories with continual learning,2026,10.1007/s10618-026-01221-y,database search,S,,,True
+s82,Asynchronous Trajectory Matching-Based Multimodal Maritime Data Fusion for Vessel Traffic Surveillance in Inland Waterways,2023,10.1109/tits.2023.3285415,database search,R,,Y,True
+shi2026,A Sequential Kalman-Newton-KM Framework for AIS and Radar Data Fusion in Restricted Inland Waterways,2026,10.3390/s26072255,database search,R,,,True
+spravil2023,Detecting Maritime GPS Spoofing Attacks Based on NMEA Sentence Integrity Monitoring,2023,10.3390/jmse11050928,other source,?,,,True
+sun2023,AIS aided marine radar target tracking in a detection occluded environment,2023,10.1016/j.oceaneng.2023.116133,database search,?,,,True
+talpur2025,"AI in Maritime Security: Applications, Challenges, Future Directions, and Key Data Sources",2025,10.3390/info16080658,database search,,,,False
+wimpenny,Securing the Automatic Identification System (AIS): Using public key cryptography to prevent spoofing whilst retaining backwards compatibility,2022,10.1017/S0373463321000837,other source,,,,False
+wolsing2022,Anomaly Detection in Maritime AIS Tracks: A Review of Recent Approaches,2022,10.3390/jmse10010112,database search,,,,False
+zaman2026,A Review of Automatic Identification System Approaches for Maritime Cyber Security,2026,10.1155/sec/5898106,other source,,,,False
+zhang2020mmsi,Detection of AIS Closing Behavior and MMSI Spoofing Behavior of Ships Based on Spatiotemporal Data,2020,10.3390/rs12040702,other source,?,,,True
+zhao2026,Graph Neural Network-Enabled Robust AIS/Radar Data Association for Intelligent Monitoring of Ship Safety,2026,10.1049/itr2.70166,database search,?,,,True
