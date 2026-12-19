@@ -21,3 +21,7 @@ The columns and codes are described in [supplementary_material/README.md](supple
 Screening used titles and abstracts and was done by one author with the help of an AI model, without a second, independent screening, so some records are likely misclassified. The keyword indicators in S2 and S5 are mentions in the title or abstract, not verified properties.
 
 Abstracts are not included because the database licences do not allow them to be redistributed. The repository contains no RADAR or AIS recordings.
+
+## Licence
+
+The authors' own material here (screening decisions, coding, appraisal and documentation) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE). You may reuse and adapt it if you credit the survey. The licence does not cover the listed papers, whose titles and bibliographic details are included only to identify them.
