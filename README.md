@@ -10,7 +10,7 @@ The survey screened 4,636 records from IEEE Xplore and Scopus (publications from
 |---|---|
 | [S1_screening_decisions.csv](supplementary_material/S1_screening_decisions.csv) | Every record with its screening decision and reason (4,636) |
 | [S2_included_studies.csv](supplementary_material/S2_included_studies.csv) | Included studies with topic and keyword indicators (1,036) |
-| [S3_quality_appraisal.csv](supplementary_material/S3_quality_appraisal.csv) | Appraisal of the works discussed in the survey (189 works, 153 appraised) |
+| [S3_quality_appraisal.csv](supplementary_material/S3_quality_appraisal.csv) | Appraisal of the works discussed in the survey (191 works, 155 appraised) |
 | [S4_search_queries.txt](supplementary_material/S4_search_queries.txt) | Exact search queries |
 | [S5_quantitative_synthesis.csv](supplementary_material/S5_quantitative_synthesis.csv) | Values behind the quantitative synthesis table (1,025) |
 

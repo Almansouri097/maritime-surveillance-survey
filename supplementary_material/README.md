@@ -27,10 +27,10 @@ Every record retrieved by the search, after duplicates were removed, with its sc
 The included studies.
 
 - `topic`: the first topic, in the order integrity, anomaly/illegal, fusion/association, deployment, clustering/routes, whose keywords the title contains. Studies on RADAR without AIS or fusion are counted under `radar`; the rest are `other`. The assignment is approximate.
-- `discussed`: `True` for the 163 studies discussed in the survey and listed in its Table I. `bib_key` gives the key in the survey's bibliography.
+- `discussed`: `True` for the 164 studies discussed in the survey and listed in its Table I. `bib_key` gives the key in the survey's bibliography.
 - `mentions_*`: whether the title or abstract contains terms indicating real data, simulated data, public data or code, a generalization or held-out test, attacks or spoofing, both RADAR and AIS, and latency or real-time operation. These are keyword mentions, not verified properties.
 
-## S3_quality_appraisal.csv (189 works)
+## S3_quality_appraisal.csv (191 works)
 
 The works discussed in the survey (its Table I) and their appraisal.
 

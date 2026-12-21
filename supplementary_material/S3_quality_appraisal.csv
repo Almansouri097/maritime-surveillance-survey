@@ -116,7 +116,9 @@ hem2024,Validation of Automatic Identification System Information With Exterocep
 iphar2020,Data integrity assessment for maritime anomaly detection,2020,10.1016/j.eswa.2020.113219,database search,?,,,True
 jacob2018,Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference,2018,10.1109/CVPR.2018.00286,other source,,,,False
 jin2023,Radar and AIS Track Association Integrated Track and Scene Features Through Deep Learning,2023,10.1109/JSEN.2023.3245647,database search,S,,,True
+katsilieris2013,Detection of malicious AIS position spoofing by exploiting radar information,2013,,other source,M,,,True
 levy2026,"AIS Cybersecurity: Challenges, Vulnerabilities, and Mitigation Strategies",2026,10.3390/jmse14141258,database search,,,,False
+liu2026naveye,NavEYE: Vision–centered multi–sensor fusion–based situational awareness system for intelligent surface vehicles,2026,10.1016/j.oceaneng.2026.126781,database search,R,,,True
 louart2023,Detection of AIS messages falsifications and spoofing by checking messages compliance with TDMA protocol,2023,10.1016/j.dsp.2023.103983,database search,R,,,True
 louart2024,An approach to detect identity spoofing in AIS messages,2024,10.1016/j.eswa.2024.124257,database search,R,,Y,True
 lu2026,Graph Learning-Driven Multi-Vessel Association: Fusing Multimodal Data for Maritime Intelligence,2026,10.1109/TITS.2026.3655007,database search,R,,,True
