@@ -12,17 +12,17 @@ Every record retrieved by the search, after duplicates were removed, with its sc
 - `source`: database from which the record was kept (IEEE Xplore first when a record was found in both).
 - `found_by`: `wider search only`, `first database search` (also retrieved by the narrower query of 2 December 2026), or `earlier search, retrieved again`.
 - `decision`:
-  - `I`: included (1,035).
-  - `E1`: not maritime (504).
+  - `I`: included (1,027).
+  - `E1`: not maritime (512).
   - `E2`: not a peer-reviewed paper (83).
   - `E3`: maritime but outside scope (2,859).
   - `E4`: not in English (153).
   - `X`: excluded at eligibility, no AIS or RADAR data (2).
 - `reason`: the reason recorded at screening.
-- `method`: `automatic rule` for records excluded by rule (no maritime term in title or abstract, document type, or language), otherwise `title/abstract, AI-assisted`. In the random sample of 200 records, `checked by the first author` marks agreement on inclusion or exclusion, and `decided by the first author` marks the 29 disagreements the author settled.
+- `method`: `automatic rule` for records excluded by rule (no maritime term in title or abstract, document type, or language), otherwise `title/abstract, AI-assisted`. In the random sample of 200 records, `checked by the first author` marks agreement on inclusion or exclusion, and `decided by the first author` marks the 29 disagreements the author settled. `topic re-check` marks 16 further records on radio emitter identification, whose decisions were proposed by an AI model and checked by the first author.
 - `topic`: main topic of the included studies (see S2).
 
-## S2_included_studies.csv (1,035 studies)
+## S2_included_studies.csv (1,027 studies)
 
 The included studies.
 
@@ -40,7 +40,7 @@ The works discussed in the survey (its Table I) and their appraisal.
 - `public_data_or_code`: Y when a public dataset is used or data or code are released.
 - `appraised`: False for reviews, regulatory texts, and design papers without an evaluation.
 
-## S5_quantitative_synthesis.csv (1,024 studies)
+## S5_quantitative_synthesis.csv (1,016 studies)
 
 The values behind the survey's quantitative synthesis table, for the included studies with an abstract.
 
