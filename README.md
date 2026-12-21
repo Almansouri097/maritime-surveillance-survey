@@ -18,7 +18,7 @@ The columns and codes are described in [supplementary_material/README.md](supple
 
 ## Limits
 
-Screening used titles and abstracts and was done by one author with the help of an AI model, without a second, independent screening, so some records are likely misclassified. The keyword indicators in S2 and S5 are mentions in the title or abstract, not verified properties.
+Screening used titles and abstracts and relied on automatic rules and an AI model. The first author checked a random sample of 200 of the model's decisions and agreed on inclusion or exclusion for 86% of them (Cohen's kappa 0.63), so some records are likely misclassified. The keyword indicators in S2 and S5 are mentions in the title or abstract, not verified properties.
 
 Abstracts are not included because the database licences do not allow them to be redistributed. The repository contains no RADAR or AIS recordings.
 
